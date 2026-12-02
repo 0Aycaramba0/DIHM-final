@@ -1,0 +1,122 @@
+{
+  "program": "reconstruct.py",
+  "created": "2026-11-24T13:33:03",
+  "source": {
+    "session": "data/sim_default",
+    "sample_override": null
+  },
+  "wavelength_nm": 430.0,
+  "channel": "all",
+  "sensor_pixel_um": 1.12,
+  "hologram_pixel_um": 1.12,
+  "roi": null,
+  "normalization": "시료 / 배경",
+  "geometry": {
+    "model": "point source (Fresnel scaling)",
+    "z1_mm_input": 24.09,
+    "z2_mm_input": 5.91,
+    "L_source_to_sensor_mm": 30.0,
+    "z1_fixed_mm": null
+  },
+  "z2_best_mm": 5.91,
+  "magnification": 1.2453300124533002,
+  "object_pixel_um": 0.89936,
+  "z_reconstruction_object_coords_um": 4745.73,
+  "autofocus": {
+    "metric": "tog",
+    "af_roi": 1024,
+    "range_mm": [
+      2.955,
+      8.865
+    ]
+  },
+  "iterations": 20,
+  "pad": 1.5,
+  "seconds": 4.4,
+  "validation": {
+    "z2_true_mm": 5.91,
+    "z2_found_mm": 5.91,
+    "bars": [
+      {
+        "width_um": 1.5,
+        "orient": "v",
+        "contrast": 0.089
+      },
+      {
+        "width_um": 1.5,
+        "orient": "h",
+        "contrast": -0.018
+      },
+      {
+        "width_um": 2.0,
+        "orient": "v",
+        "contrast": 0.257
+      },
+      {
+        "width_um": 2.0,
+        "orient": "h",
+        "contrast": 0.183
+      },
+      {
+        "width_um": 2.5,
+        "orient": "v",
+        "contrast": 0.255
+      },
+      {
+        "width_um": 2.5,
+        "orient": "h",
+        "contrast": 0.413
+      },
+      {
+        "width_um": 3.0,
+        "orient": "v",
+        "contrast": 0.486
+      },
+      {
+        "width_um": 3.0,
+        "orient": "h",
+        "contrast": 0.505
+      },
+      {
+        "width_um": 4.0,
+        "orient": "v",
+        "contrast": 0.53
+      },
+      {
+        "width_um": 4.0,
+        "orient": "h",
+        "contrast": 0.557
+      },
+      {
+        "width_um": 5.0,
+        "orient": "v",
+        "contrast": 0.514
+      },
+      {
+        "width_um": 5.0,
+        "orient": "h",
+        "contrast": 0.566
+      },
+      {
+        "width_um": 6.0,
+        "orient": "v",
+        "contrast": 0.505
+      },
+      {
+        "width_um": 6.0,
+        "orient": "h",
+        "contrast": 0.541
+      },
+      {
+        "width_um": 8.0,
+        "orient": "v",
+        "contrast": 0.472
+      },
+      {
+        "width_um": 8.0,
+        "orient": "h",
+        "contrast": 0.63
+      }
+    ]
+  }
+}

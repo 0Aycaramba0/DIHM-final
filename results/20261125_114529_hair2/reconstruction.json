@@ -1,0 +1,48 @@
+{
+  "program": "reconstruct.py",
+  "created": "2026-11-25T15:38:24",
+  "source": {
+    "session": "data/20261125_114529_hair2",
+    "sample_override": null
+  },
+  "wavelength_nm": 430.0,
+  "channel": "B",
+  "sensor_pixel_um": 1.12,
+  "hologram_pixel_um": 2.24,
+  "roi": null,
+  "normalization": "배경 없음: 시료 영상을 크게 흐린 것으로 나눔",
+  "geometry": {
+    "model": "point source (Fresnel scaling)",
+    "z1_mm_input": 24.09,
+    "z2_mm_input": 5.91,
+    "L_source_to_sensor_mm": 30.0,
+    "z1_fixed_mm": null
+  },
+  "z2_best_mm": 4.122225,
+  "magnification": 1.1592959595637569,
+  "object_pixel_um": 1.9322072000000003,
+  "z_reconstruction_object_coords_um": 3555.8003683125007,
+  "autofocus": {
+    "metric": "tog",
+    "af_roi": 1024,
+    "range_mm": [
+      2.955,
+      8.865
+    ]
+  },
+  "iterations": 0,
+  "pad": 1.5,
+  "figures": [
+    "steps.png",
+    "compare.png",
+    "focus_montage.png",
+    "channel_compare.png",
+    "refocus.gif"
+  ],
+  "figure_roi_yxn": [
+    461,
+    761,
+    400
+  ],
+  "seconds": 12.1
+}

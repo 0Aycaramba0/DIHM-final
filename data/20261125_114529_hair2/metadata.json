@@ -1,0 +1,93 @@
+{
+  "program": "capture.py",
+  "mode": "still",
+  "created": "2026-11-25T11:45:29",
+  "host": "hostname",
+  "led": {
+    "wavelength_nm": 430.0,
+    "current_mA_measured": null,
+    "control": "always_on",
+    "gpio_pin": null,
+    "pi_uptime_s": 1010
+  },
+  "geometry_mm": {
+    "z1_source_to_sample": 24.09,
+    "z2_sample_to_sensor": 5.91
+  },
+  "pixel_pitch_um": 1.12,
+  "note": "머리카락을 센서 가운데에 다시 놓음. 시료 먼저, 배경은 나중에. z1·z2는 논문 값(실측 아님)",
+  "requested": {
+    "exposure_us": 100000,
+    "analogue_gain": 1.0,
+    "colour_gains": [
+      1.0,
+      3.0
+    ]
+  },
+  "warnings": [],
+  "raw": {
+    "format": "SBGGR10",
+    "bayer_order": "BGGR",
+    "size_wh": [
+      3280,
+      2464
+    ],
+    "sensor_bit_depth": 10,
+    "storage": "uint16 .npy, 배열 모양 (높이, 너비), 16비트 눈금 (10비트 값 × 64)"
+  },
+  "parts": {
+    "sample": {
+      "file": "sample_raw.npy",
+      "captured": "2026-11-25T11:45:32",
+      "n_frames": 4,
+      "capture_seconds": 1.37,
+      "scale_to_16bit": 64.0,
+      "preview": "sample_preview.jpg",
+      "black_level_16bit": 4096.0,
+      "black_level_source": "SensorBlackLevels",
+      "actual": {
+        "ExposureTime": 99999,
+        "AnalogueGain": 1.0,
+        "DigitalGain": 1.0000044107437134,
+        "ColourGains": [
+          1.0,
+          3.0
+        ],
+        "FrameDuration": 100982,
+        "SensorBlackLevels": [
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "SensorTimestamp": 1011590947000
+      },
+      "stats": {
+        "B": {
+          "mean": 25935.8,
+          "signal_frac": 0.3555,
+          "max": 65088,
+          "saturated_frac": 1e-06
+        },
+        "G1": {
+          "mean": 9900.3,
+          "signal_frac": 0.0945,
+          "max": 24352,
+          "saturated_frac": 0.0
+        },
+        "G2": {
+          "mean": 8953.7,
+          "signal_frac": 0.0791,
+          "max": 22256,
+          "saturated_frac": 0.0
+        },
+        "R": {
+          "mean": 6678.5,
+          "signal_frac": 0.042,
+          "max": 11792,
+          "saturated_frac": 0.0
+        }
+      }
+    }
+  }
+}

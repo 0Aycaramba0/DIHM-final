@@ -1,0 +1,150 @@
+{
+  "program": "capture.py",
+  "mode": "still",
+  "created": "2026-11-25T11:30:23",
+  "host": "hostname",
+  "led": {
+    "wavelength_nm": null,
+    "current_mA_measured": null,
+    "control": "always_on",
+    "gpio_pin": null,
+    "pi_uptime_s": 104
+  },
+  "geometry_mm": {
+    "z1_source_to_sample": null,
+    "z2_sample_to_sensor": null
+  },
+  "pixel_pitch_um": 1.12,
+  "note": "렌즈 단 채 파이프라인 시험 (홀로그램 아님)",
+  "requested": {
+    "exposure_us": 100000,
+    "analogue_gain": 1.0,
+    "colour_gains": [
+      1.0,
+      3.0
+    ]
+  },
+  "warnings": [
+    "--wavelength(LED 파장 nm)를 넣지 않았습니다. 재구성 전에 metadata.json에 적어 주세요.",
+    "--z1, --z2(mm)를 넣지 않았습니다. 실측값을 metadata.json에 적어 주세요.",
+    "sample: 포화 픽셀 0.10 % → 노출을 줄이세요."
+  ],
+  "raw": {
+    "format": "SBGGR10",
+    "bayer_order": "BGGR",
+    "size_wh": [
+      3280,
+      2464
+    ],
+    "sensor_bit_depth": 10,
+    "storage": "uint16 .npy, 배열 모양 (높이, 너비), 16비트 눈금 (10비트 값 × 64)"
+  },
+  "parts": {
+    "background": {
+      "file": "background_raw.npy",
+      "captured": "2026-11-25T11:30:26",
+      "n_frames": 2,
+      "capture_seconds": 0.79,
+      "scale_to_16bit": 64.0,
+      "preview": "background_preview.jpg",
+      "black_level_16bit": 4096.0,
+      "black_level_source": "SensorBlackLevels",
+      "actual": {
+        "ExposureTime": 99999,
+        "AnalogueGain": 1.0,
+        "DigitalGain": 1.0000044107437134,
+        "ColourGains": [
+          1.0,
+          3.0
+        ],
+        "FrameDuration": 100982,
+        "SensorBlackLevels": [
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "SensorTimestamp": 105795815000
+      },
+      "stats": {
+        "B": {
+          "mean": 26611.5,
+          "signal_frac": 0.3665,
+          "max": 65472,
+          "saturated_frac": 0.000971
+        },
+        "G1": {
+          "mean": 10116.4,
+          "signal_frac": 0.098,
+          "max": 32736,
+          "saturated_frac": 0.0
+        },
+        "G2": {
+          "mean": 8940.9,
+          "signal_frac": 0.0789,
+          "max": 28960,
+          "saturated_frac": 0.0
+        },
+        "R": {
+          "mean": 6739.6,
+          "signal_frac": 0.043,
+          "max": 14944,
+          "saturated_frac": 0.0
+        }
+      }
+    },
+    "sample": {
+      "file": "sample_raw.npy",
+      "captured": "2026-11-25T11:30:29",
+      "n_frames": 2,
+      "capture_seconds": 0.76,
+      "scale_to_16bit": 64.0,
+      "preview": "sample_preview.jpg",
+      "black_level_16bit": 4096.0,
+      "black_level_source": "SensorBlackLevels",
+      "actual": {
+        "ExposureTime": 99999,
+        "AnalogueGain": 1.0,
+        "DigitalGain": 1.0000044107437134,
+        "ColourGains": [
+          1.0,
+          3.0
+        ],
+        "FrameDuration": 100982,
+        "SensorBlackLevels": [
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "SensorTimestamp": 109010019000
+      },
+      "stats": {
+        "B": {
+          "mean": 26685.3,
+          "signal_frac": 0.3677,
+          "max": 65472,
+          "saturated_frac": 0.001033
+        },
+        "G1": {
+          "mean": 10144.5,
+          "signal_frac": 0.0984,
+          "max": 33088,
+          "saturated_frac": 0.0
+        },
+        "G2": {
+          "mean": 8963.2,
+          "signal_frac": 0.0792,
+          "max": 29408,
+          "saturated_frac": 0.0
+        },
+        "R": {
+          "mean": 6753.9,
+          "signal_frac": 0.0433,
+          "max": 14880,
+          "saturated_frac": 0.0
+        }
+      }
+    }
+  }
+}

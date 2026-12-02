@@ -1,0 +1,96 @@
+{
+  "program": "capture.py",
+  "mode": "still",
+  "created": "2026-12-02T10:31:45",
+  "host": "hostname",
+  "led": {
+    "wavelength_nm": 430.0,
+    "current_mA_measured": null,
+    "control": "always_on",
+    "gpio_pin": null,
+    "pi_uptime_s": 3397
+  },
+  "geometry_mm": {
+    "z1_source_to_sample": 24.09,
+    "z2_sample_to_sensor": 5.91
+  },
+  "pixel_pitch_um": 1.12,
+  "note": "",
+  "requested": {
+    "exposure_us": 188144,
+    "analogue_gain": 1.0,
+    "colour_gains": [
+      1.0,
+      1.0
+    ]
+  },
+  "warnings": [
+    "background: 포화 픽셀 0.19 % → 노출을 줄이세요."
+  ],
+  "raw": {
+    "format": "SBGGR10",
+    "bayer_order": "BGGR",
+    "size_wh": [
+      3280,
+      2464
+    ],
+    "sensor_bit_depth": 10,
+    "storage": "uint16 .npy, 배열 모양 (높이, 너비), 16비트 눈금 (10비트 값 × 64)"
+  },
+  "parts": {
+    "background": {
+      "file": "background_raw.npy",
+      "captured": "2026-12-02T10:31:50",
+      "n_frames": 4,
+      "capture_seconds": 2.1,
+      "scale_to_16bit": 64.0,
+      "preview": "background_preview.jpg",
+      "preview_note": "RAW B 픽셀 흑백, 대비 늘림",
+      "black_level_16bit": 4096.0,
+      "black_level_source": "SensorBlackLevels",
+      "actual": {
+        "ExposureTime": 188127,
+        "AnalogueGain": 1.0,
+        "DigitalGain": 1.0000865459442139,
+        "ColourGains": [
+          1.0,
+          1.0
+        ],
+        "FrameDuration": 189129,
+        "SensorBlackLevels": [
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "SensorTimestamp": 3399380705000
+      },
+      "stats": {
+        "B": {
+          "mean": 28717.1,
+          "signal_frac": 0.4007,
+          "max": 65472,
+          "saturated_frac": 0.001931
+        },
+        "G1": {
+          "mean": 10606.6,
+          "signal_frac": 0.106,
+          "max": 32848,
+          "saturated_frac": 0.0
+        },
+        "G2": {
+          "mean": 9258.3,
+          "signal_frac": 0.084,
+          "max": 28704,
+          "saturated_frac": 0.0
+        },
+        "R": {
+          "mean": 6926.0,
+          "signal_frac": 0.0461,
+          "max": 14336,
+          "saturated_frac": 0.0
+        }
+      }
+    }
+  }
+}

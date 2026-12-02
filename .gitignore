@@ -1,0 +1,8 @@
+# 맥·파이썬 임시 파일
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+software/.venv/
+# 배포 zip은 빌드 결과물 → GitHub Releases에 올린다
+software/dist/

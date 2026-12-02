@@ -1,0 +1,86 @@
+{
+  "z2_true_mm": 5.91,
+  "z2_found_mm": 5.91,
+  "bars": [
+    {
+      "width_um": 1.5,
+      "orient": "v",
+      "contrast": 0.089
+    },
+    {
+      "width_um": 1.5,
+      "orient": "h",
+      "contrast": -0.018
+    },
+    {
+      "width_um": 2.0,
+      "orient": "v",
+      "contrast": 0.257
+    },
+    {
+      "width_um": 2.0,
+      "orient": "h",
+      "contrast": 0.183
+    },
+    {
+      "width_um": 2.5,
+      "orient": "v",
+      "contrast": 0.255
+    },
+    {
+      "width_um": 2.5,
+      "orient": "h",
+      "contrast": 0.413
+    },
+    {
+      "width_um": 3.0,
+      "orient": "v",
+      "contrast": 0.486
+    },
+    {
+      "width_um": 3.0,
+      "orient": "h",
+      "contrast": 0.505
+    },
+    {
+      "width_um": 4.0,
+      "orient": "v",
+      "contrast": 0.53
+    },
+    {
+      "width_um": 4.0,
+      "orient": "h",
+      "contrast": 0.557
+    },
+    {
+      "width_um": 5.0,
+      "orient": "v",
+      "contrast": 0.514
+    },
+    {
+      "width_um": 5.0,
+      "orient": "h",
+      "contrast": 0.566
+    },
+    {
+      "width_um": 6.0,
+      "orient": "v",
+      "contrast": 0.505
+    },
+    {
+      "width_um": 6.0,
+      "orient": "h",
+      "contrast": 0.541
+    },
+    {
+      "width_um": 8.0,
+      "orient": "v",
+      "contrast": 0.472
+    },
+    {
+      "width_um": 8.0,
+      "orient": "h",
+      "contrast": 0.63
+    }
+  ]
+}

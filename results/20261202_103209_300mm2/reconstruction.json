@@ -1,0 +1,48 @@
+{
+  "program": "reconstruct.py",
+  "created": "2026-12-02T10:34:56",
+  "source": {
+    "session": "data/20261202_103209_300mm2",
+    "sample_override": null
+  },
+  "wavelength_nm": 430.0,
+  "channel": "B",
+  "sensor_pixel_um": 1.12,
+  "hologram_pixel_um": 2.24,
+  "roi": null,
+  "normalization": "시료 / 배경",
+  "geometry": {
+    "model": "point source (Fresnel scaling)",
+    "z1_mm_input": 24.09,
+    "z2_mm_input": 5.91,
+    "L_source_to_sensor_mm": 30.0,
+    "z1_fixed_mm": null
+  },
+  "z2_best_mm": 2.955,
+  "magnification": 1.1092623405435384,
+  "object_pixel_um": 2.0193600000000003,
+  "z_reconstruction_object_coords_um": 2663.9325000000003,
+  "autofocus": {
+    "metric": "tog",
+    "af_roi": 1024,
+    "range_mm": [
+      2.955,
+      8.865
+    ]
+  },
+  "iterations": 0,
+  "pad": 1.5,
+  "figures": [
+    "steps.png",
+    "compare.png",
+    "focus_montage.png",
+    "channel_compare.png",
+    "refocus.gif"
+  ],
+  "figure_roi_yxn": [
+    361,
+    261,
+    400
+  ],
+  "seconds": 4.7
+}

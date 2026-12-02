@@ -1,0 +1,4 @@
+# DIHM 가져오기·복원 GUI 실행에 필요한 패키지 (Python 3.10 이상)
+numpy>=2.0,<3
+matplotlib>=3.8,<4
+pillow>=10,<13

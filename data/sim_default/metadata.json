@@ -1,0 +1,34 @@
+{
+  "program": "simulate.py",
+  "mode": "still",
+  "simulated": true,
+  "led": {
+    "wavelength_nm": 430.0
+  },
+  "geometry_mm": {
+    "z1_source_to_sample": 24.09,
+    "z2_sample_to_sensor": 5.91
+  },
+  "pixel_pitch_um": 1.12,
+  "raw": {
+    "bayer_order": "RGGB",
+    "sensor_bit_depth": 10,
+    "size_wh": [
+      1024,
+      1024
+    ],
+    "storage": "uint16 .npy, 16비트 눈금 (10비트 값 × 64)"
+  },
+  "parts": {
+    "background": {
+      "file": "background_raw.npy",
+      "black_level_16bit": 4096.0
+    },
+    "sample": {
+      "file": "sample_raw.npy",
+      "black_level_16bit": 4096.0
+    }
+  },
+  "note": "시뮬레이션",
+  "warnings": []
+}
